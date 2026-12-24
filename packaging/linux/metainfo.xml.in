@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.djvutopdf</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>DJVU to PDF</name>
+  <summary>Convert DjVu documents to searchable PDF files</summary>
+  <summary xml:lang="de">DjVu-Dokumente in durchsuchbare PDF-Dateien umwandeln</summary>
+  <summary xml:lang="fr">Convertit des documents DjVu en fichiers PDF consultables</summary>
+  <developer id="io.github.djvutopdf"><name>DJVU to PDF authors</name></developer>
+  <description>
+    <p>DJVU to PDF turns DjVu books and scans into standard PDF files. Page size, order and rotation are kept, the black and white text layer is stored losslessly at full resolution, and an existing OCR text layer and the bookmarks are carried over.</p>
+    <p>Several files or whole folders can be converted in one go, also several at the same time. Damaged pages are replaced by notice pages, so the page numbers stay correct. Everything happens on your own computer; the program does not need an internet connection.</p>
+  </description>
+  <launchable type="desktop-id">io.github.djvutopdf.desktop</launchable>
+  <provides><mediatype>image/vnd.djvu</mediatype><mediatype>image/vnd.djvu+multipage</mediatype></provides>
+  <content_rating type="oars-1.1"/>
+  <releases><release version="@VERSION@" date="@DATE@"/></releases>
+</component>

@@ -1,0 +1,24 @@
+[Desktop Entry]
+Type=Application
+Name=DJVU to PDF
+GenericName=DjVu to PDF converter
+GenericName[de]=DjVu-zu-PDF-Konverter
+GenericName[fr]=Convertisseur DjVu vers PDF
+Comment=Convert DjVu documents to searchable PDF files
+Comment[ar]=تحويل مستندات DjVu إلى ملفات PDF قابلة للبحث
+Comment[bn]=DjVu নথিকে অনুসন্ধানযোগ্য PDF ফাইলে রূপান্তর করুন
+Comment[de]=DjVu-Dokumente in durchsuchbare PDF-Dateien umwandeln
+Comment[es]=Convierte documentos DjVu en archivos PDF con texto buscable
+Comment[fr]=Convertit des documents DjVu en fichiers PDF consultables
+Comment[hi]=DjVu दस्तावेज़ों को खोजने योग्य PDF फ़ाइलों में बदलें
+Comment[pt]=Converte documentos DjVu em ficheiros PDF pesquisáveis
+Comment[ru]=Преобразование документов DjVu в PDF с поиском по тексту
+Comment[ur]=DjVu دستاویزات کو قابلِ تلاش PDF فائلوں میں تبدیل کریں
+Comment[zh_CN]=将 DjVu 文档转换为可搜索的 PDF 文件
+Exec=djvu-to-pdf %F
+Icon=io.github.djvutopdf
+Terminal=false
+Categories=Office;
+MimeType=image/vnd.djvu;image/vnd.djvu+multipage;image/x-djvu;image/x.djvu;
+Keywords=DjVu;PDF;convert;scan;book;Buch;umwandeln;konvertieren;livre;convertir;
+StartupWMClass=io-github-djvutopdf-MainKt

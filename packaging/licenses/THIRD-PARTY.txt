@@ -1,0 +1,34 @@
+Third-party components in the installation packages of DJVU to PDF
+====================================================================
+
+DJVU to PDF itself: GNU General Public License, version 3 or (at your option) any later version (GPL-3.0.txt).
+The complete source code, including DjVuLibre and all build scripts, is in the repository that offers these packages.
+
+Conversion program app/djvu2pdf             License                                       Text
+------------------------------------------  --------------------------------------------  -------------------------
+DjVuLibre 3.5.30.1                          GNU GPL 2 or later                            GPL-2.0.txt, DjVuLibre-COPYRIGHT.txt
+IJG JPEG library 9f                         IJG License                                   IJG-README.txt
+zlib 1.3.1                                  zlib License                                  zlib.txt
+libc++, libunwind (Linux)                   Apache License 2.0 with LLVM Exceptions       LLVM.txt
+winpthreads (Windows)                       MIT License, BSD 3-Clause License             winpthreads-MIT.txt
+libgcc, libstdc++ (Windows)                 GNU GPL 3 with GCC Runtime Library Exception  GPL-3.0.txt
+
+User interface                              License                                       Text
+------------------------------------------  --------------------------------------------  -------------------------
+Kotlin standard library, kotlinx libraries  Apache License 2.0                            Apache-2.0.txt
+Compose Multiplatform, AndroidX, Skiko      Apache License 2.0                            Apache-2.0.txt
+JetBrains Runtime API, JSpecify             Apache License 2.0                            Apache-2.0.txt
+Java Native Access (JNA) 5.19.1             Apache License 2.0 (chosen; or LGPL 2.1+)     Apache-2.0.txt
+FileKit 0.17.1                              MIT License                                   FileKit-MIT.txt
+dbus-java 5.2.2                             MIT License                                   dbus-java-MIT.txt
+SLF4J API 2.0.17                            MIT License                                   SLF4J-MIT.txt
+Skia (part of Skiko)                        BSD 3-Clause License                          Skia-BSD.txt
+ICU (part of Skiko)                         Unicode License                               ICU-Unicode.txt
+HarfBuzz (part of Skiko)                    "Old MIT" License                             HarfBuzz.txt
+Eclipse Temurin 21 (OpenJDK) runtime        GNU GPL 2 with Classpath Exception            ../runtime/legal/
+AppImage runtime (AppImage file only)       MIT License                                   AppImage-runtime-MIT.txt
+
+Source code of the Java runtime: https://github.com/adoptium/jdk21u (tag jdk-21.0.13.1+2_adopt) and
+https://adoptium.net/temurin/releases/?version=21
+
+This software is based in part on the work of the Independent JPEG Group.

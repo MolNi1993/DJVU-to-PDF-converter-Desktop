@@ -1,0 +1,18 @@
+#include <winver.h>
+1 VERSIONINFO
+FILEVERSION VERSION_COMMA
+PRODUCTVERSION VERSION_COMMA
+FILETYPE VFT_APP
+BEGIN
+  BLOCK "StringFileInfo" BEGIN
+    BLOCK "040904b0" BEGIN
+      VALUE "FileDescription", "DjVu to PDF converter (command line)"
+      VALUE "OriginalFilename", "djvu2pdf.exe"
+      VALUE "ProductName", "DJVU to PDF"
+      VALUE "LegalCopyright", "GPL-3.0-or-later; contains DjVuLibre"
+    END
+  END
+  BLOCK "VarFileInfo" BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END
